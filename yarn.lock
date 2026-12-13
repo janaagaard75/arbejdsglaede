@@ -3746,13 +3746,13 @@ __metadata:
     mobx: "npm:^7.1.8"
     mobx-persist-store: "npm:^1.1.8"
     mobx-react-lite: "npm:^5.1.4"
-    nativewind: "npm:5.0.0-rc.1"
+    nativewind: "npm:5.0.0-rc.2"
     prettier: "npm:^3.10.2"
     prettier-plugin-tailwindcss: "npm:^0.8.1"
     react: "npm:19.3.0"
     react-i18next: "npm:^18.0.3"
     react-native: "npm:0.88.2"
-    react-native-css: "npm:3.1.0-rc.1"
+    react-native-css: "npm:4.0.0-rc.1"
     react-native-gesture-handler: "npm:~3.3.0"
     react-native-reanimated: "npm:4.7.1"
     react-native-safe-area-context: "npm:~5.11.1"
@@ -7011,15 +7011,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nativewind@npm:5.0.0-rc.1":
-  version: 5.0.0-rc.1
-  resolution: "nativewind@npm:5.0.0-rc.1"
+"nativewind@npm:5.0.0-rc.2":
+  version: 5.0.0-rc.2
+  resolution: "nativewind@npm:5.0.0-rc.2"
   dependencies:
     tailwindcss-safe-area: "npm:^1.1.0"
   peerDependencies:
-    react-native-css: 3.1.0-rc.1
+    react-native-css: 4.0.0-rc.1
     tailwindcss: ">4.1.11"
-  checksum: 10c0/2f15c11f8018ecae5488b1ea328bda66b7eead5b5823ca594f6b96359960cd93a91244959832a9f991e01438e81f6b7fcaff6a10af5394f17aab09cfa9acbfd7
+  checksum: 10c0/051860f4d5a40fa5db93f74227b6714f636e46284d33a3417c7f34a2470374bdf2374e5309aef69a593cdfeb8122ed1d4785a45d85fa82e4c671915a17466a4d
   languageName: node
   linkType: hard
 
@@ -7694,9 +7694,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-css@npm:3.1.0-rc.1":
-  version: 3.1.0-rc.1
-  resolution: "react-native-css@npm:3.1.0-rc.1"
+"react-native-css@npm:4.0.0-rc.1":
+  version: 4.0.0-rc.1
+  resolution: "react-native-css@npm:4.0.0-rc.1"
   dependencies:
     "@types/debug": "npm:^4.1.12"
     babel-plugin-react-compiler: "npm:^19.1.0-rc.2"
@@ -7708,7 +7708,7 @@ __metadata:
     lightningcss: ">=1.27.0"
     react: ">=19"
     react-native: ">=0.81"
-  checksum: 10c0/e17bacc2b3e393456b36463f4003f3f3cfb2823b9a6a482259564cc691775b8e7253d042ad04b5d6c552039c0a16f6e2ccefba8154910ddec0919cc832f1a1d2
+  checksum: 10c0/879d6ca0f96f0e304d2037cb6507ab008e2876ee25437e3102dc5a1f417d0e3ca08ea2ab7f15b912a3a8ad4110d76db1c071152a9ca861f06c5aa17f53d50c2c
   languageName: node
   linkType: hard
 
