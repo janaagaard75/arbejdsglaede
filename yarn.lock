@@ -3728,7 +3728,7 @@ __metadata:
     eslint-plugin-react-hooks: "npm:^7.1.1"
     eslint-plugin-react-native: "npm:^5.0.0"
     eslint-plugin-react-refresh: "npm:^0.5.8"
-    eslint-plugin-react-you-might-not-need-an-effect: "npm:^1.2.0"
+    eslint-plugin-react-you-might-not-need-an-effect: "npm:^1.4.0"
     expo: "npm:^58.1.3"
     expo-camera: "npm:~58.0.15"
     expo-constants: "npm:~58.0.16"
@@ -4871,12 +4871,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-react-you-might-not-need-an-effect@npm:^1.2.0":
-  version: 1.2.0
-  resolution: "eslint-plugin-react-you-might-not-need-an-effect@npm:1.2.0"
+"eslint-plugin-react-you-might-not-need-an-effect@npm:^1.4.0":
+  version: 1.4.0
+  resolution: "eslint-plugin-react-you-might-not-need-an-effect@npm:1.4.0"
   peerDependencies:
     eslint: ">=8.40.0"
-  checksum: 10c0/bda7c613d368e33a1b146d75d4f1f16a996059ff1d58d6cac3f75bcf2903b0d23f93f2f9adb10c23bf862fcc9e1ee30856587ecafd2b416ca34832a3b5212ca7
+  checksum: 10c0/ea5f35d5565a4ed396df7ba2038351cbba651e0f5c8dfa80fee3b3ac026d6def11e4600b82490b9a092c938092acefb3b2303b34e8be8531a162848206e671ef
   languageName: node
   linkType: hard
 
