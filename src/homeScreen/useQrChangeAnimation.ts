@@ -406,6 +406,7 @@ export const useQrChangeAnimation = () => {
     // The persisted store is an external system that can hydrate or reset independently of this component.
     // eslint-disable-next-line react-you-might-not-need-an-effect/no-event-handler
     if (pendingChangeId === undefined && !isAnimating) {
+      // eslint-disable-next-line react-you-might-not-need-an-effect/no-derived-state
       updateDisplayedValues({
         hearts: persistedHearts,
         percentage: persistedPercentage,
